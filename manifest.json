@@ -1,0 +1,11 @@
+{
+  "name": "HUNK_Loadout_Details",
+  "version_number": "0.1.0",
+  "website_url": "",
+  "description": "Independent UI addon with audited HUNK weapon and skill details, including Misc sidearms. Requires HUNK 1.5.3 and LookingGlass 1.16.3. Experimental; no in-game validation yet.",
+  "dependencies": [
+    "rob-HUNK-1.5.3",
+    "DropPod-LookingGlass-1.16.3",
+    "bbepis-BepInExPack-5.4.2113"
+  ]
+}
